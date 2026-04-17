@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# macOS
+.DS_Store
+
+# Dataset (too large for GitHub — download from Kaggle)
+Project1/data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
